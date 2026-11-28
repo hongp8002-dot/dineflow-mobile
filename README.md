@@ -20,7 +20,7 @@
 
 1. **Clone repository:**
    ```bash
-   git clone https://github.com/NguyenHoang-Bao/dineflow-mobile.git
+   git clone https://github.com/hongp8002-dot/dineflow-mobile.git
    cd dineflow-mobile
    ```
 
